@@ -1,0 +1,10 @@
+{
+  "name": "opencode-security-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Credential guard targeting OpenCode v1",
+  "scripts": {
+    "test": "bun test"
+  }
+}
